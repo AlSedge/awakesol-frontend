@@ -24,6 +24,26 @@
   ],
   "redirects": [
     {
+      "source": "/health/living-well/266a96cf-ec69-434c-a1bb-f4a86e310218",
+      "destination": "/health/living-well",
+      "permanent": true
+    },
+    {
+      "source": "/health/living-well/dab5fced-80c6-4e57-88d3-8f65a9c66c0c",
+      "destination": "/health/living-well",
+      "permanent": true
+    },
+    {
+      "source": "/learning/ai/d8af7481-e3c6-4686-9ef5-cb8a40a985f0",
+      "destination": "/learning/ai/ai-best-tools",
+      "permanent": true
+    },
+    {
+      "source": "/nature/wildlife/19a78ebd-8dbe-4712-8c95-235a8362faf4",
+      "destination": "/nature/wildlife",
+      "permanent": true
+    },
+    {
       "source": "/cuddles-loses-his-home-childrens-adventure-book",
       "destination": "https://www.aloraswift.com/books/cuddles-loses-his-home",
       "permanent": true
