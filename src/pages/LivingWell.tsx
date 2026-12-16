@@ -1,5 +1,5 @@
 import { useEffect, useState } from 'react';
-import { Activity, ArrowLeft, ArrowRight, Sun, Apple, Heart, Leaf, Loader2, Youtube, ExternalLink } from 'lucide-react';
+import { Activity, ArrowLeft, ArrowRight, Sun, Apple, Heart, Leaf, Loader2, PlayCircle, ExternalLink } from 'lucide-react';
 import Navigation from '../components/Navigation';
 import Footer from '../components/Footer';
 import { Link } from 'react-router-dom';
@@ -166,7 +166,7 @@ export default function LivingWell() {
             <div className="flex flex-col md:flex-row md:items-center md:justify-between gap-6 mb-8">
               <div>
                 <div className="inline-flex items-center gap-2 rounded-full bg-white/10 px-4 py-2 text-sm font-bold text-rose-300 mb-4">
-                  <Youtube size={16} />
+                  <PlayCircle size={16} />
                   Watch
                 </div>
                 <h2 className="text-3xl font-extrabold">Living Well After 60 on YouTube</h2>
