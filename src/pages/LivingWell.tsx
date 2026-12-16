@@ -1,5 +1,5 @@
 import { useEffect, useState } from 'react';
-import { Activity, ArrowLeft, ArrowRight, Sun, Apple, Heart, Leaf, Loader2, } from 'lucide-react';
+import { Activity, ArrowLeft, ArrowRight, Sun, Apple, Heart, Leaf, Loader2, Youtube, ExternalLink } from 'lucide-react';
 import Navigation from '../components/Navigation';
 import Footer from '../components/Footer';
 import { Link } from 'react-router-dom';
@@ -92,10 +92,10 @@ export default function LivingWell() {
                 Vibrant Living
               </div>
               <h1 className="text-4xl md:text-6xl font-extrabold text-slate-900 mb-6 tracking-tight">
-                Living Well <span className="text-transparent bg-clip-text bg-gradient-to-r from-rose-500 to-orange-400">Every Day</span>
+                Living Well <span className="text-transparent bg-clip-text bg-gradient-to-r from-rose-500 to-orange-400">After 60</span>
               </h1>
               <p className="text-lg md:text-xl text-slate-600 font-medium leading-relaxed">
-                Practical advice, daily habits, and science-backed tips for maintaining your physical and mental wellbeing. Small changes can lead to a vibrant and fulfilling life.
+                Practical advice, daily habits, and science-backed tips for maintaining your physical and mental wellbeing after 60. Small changes can lead to a vibrant and fulfilling life — and the same advice is on our <a href="https://www.youtube.com/channel/UCItcAg_mDS2IqBmZpfsSSbw" target="_blank" rel="noopener noreferrer" className="text-rose-600 font-bold hover:text-rose-700">Living Well After 60 YouTube channel</a>.
               </p>
             </div>
             <div className="flex-1 w-full relative">
@@ -159,6 +159,49 @@ export default function LivingWell() {
                 })}
               </div>
             )}
+          </div>
+
+          {/* Watch on YouTube */}
+          <div className="mb-20 bg-slate-900 rounded-[3rem] p-8 md:p-12 text-white">
+            <div className="flex flex-col md:flex-row md:items-center md:justify-between gap-6 mb-8">
+              <div>
+                <div className="inline-flex items-center gap-2 rounded-full bg-white/10 px-4 py-2 text-sm font-bold text-rose-300 mb-4">
+                  <Youtube size={16} />
+                  Watch
+                </div>
+                <h2 className="text-3xl font-extrabold">Living Well After 60 on YouTube</h2>
+                <p className="text-slate-300 mt-3 max-w-xl">
+                  The same practical advice, in short videos — health, food and everyday living after 60. Subscribe to catch new episodes.
+                </p>
+              </div>
+              <a
+                href="https://www.youtube.com/channel/UCItcAg_mDS2IqBmZpfsSSbw"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-2 bg-rose-600 hover:bg-rose-500 text-white font-bold py-4 px-8 rounded-full transition-colors shadow-xl whitespace-nowrap"
+              >
+                Subscribe on YouTube <ExternalLink size={18} />
+              </a>
+            </div>
+            <div className="grid md:grid-cols-2 gap-6">
+              {[
+                { id: 'Ddy2enwi9bQ', title: "Coffee and Parkinson's Risk: What a Study of 130,000 People Found" },
+                { id: '1m6Tr5VPgWI', title: "Men's Health Over 65" },
+                { id: 'l8nAWsb4bFA', title: 'Gut Health — Learn about your intestines' },
+                { id: 'h1O-h6JHCuA', title: "Men's Health Over 50" },
+              ].map((v) => (
+                <div key={v.id} className="rounded-2xl overflow-hidden bg-black aspect-video">
+                  <iframe
+                    className="w-full h-full"
+                    src={`https://www.youtube-nocookie.com/embed/${v.id}`}
+                    title={v.title}
+                    loading="lazy"
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                    allowFullScreen
+                  />
+                </div>
+              ))}
+            </div>
           </div>
 
           {/* Call to action */}

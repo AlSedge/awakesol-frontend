@@ -84,10 +84,10 @@ const HUBS = {
     types: ['dogArticle'],
   },
   '/health/living-well': {
-    title: 'Living Well: Senior Health & Wellness Tips | Awakesol',
-    description: 'Practical daily habits, nutrition advice, and wellness tips for a vibrant life at any age.',
-    heading: 'Living Well',
-    intro: 'Practical, science-informed guidance for living well at any age - mobility, safety, wellness, and everyday health.',
+    title: 'Living Well After 60: Practical Health Guides | Awakesol',
+    description: 'Practical, science-informed health and wellbeing guides for people over 60 - mobility, home safety, everyday tech and living well.',
+    heading: 'Living Well After 60',
+    intro: 'Practical, science-informed guidance for living well after 60 - mobility, safety, everyday tech and wellbeing, with videos on the Living Well After 60 YouTube channel.',
     types: ['livingWellArticle'],
   },
   '/health/brain-health': {

@@ -75,9 +75,9 @@ const ROUTE_META: Record<string, SeoMeta> = {
       'Curated book recommendations on longevity, cognitive health, personal growth, and finding joy every day.',
   },
   '/health/living-well': {
-    title: 'Living Well: Senior Health & Wellness Tips | Awakesol',
+    title: 'Living Well After 60: Practical Health Guides | Awakesol',
     description:
-      'Practical daily habits, nutrition advice, and wellness tips for a vibrant life at any age.',
+      'Practical, science-informed health and wellbeing guides for people over 60 - mobility, home safety, everyday tech and living well.',
   },
   '/health/living-well/:id': {
     title: 'Wellness Tips | Awakesol',
